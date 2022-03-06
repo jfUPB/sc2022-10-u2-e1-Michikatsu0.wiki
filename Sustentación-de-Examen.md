@@ -4,6 +4,7 @@
 
 ## Explicación de arrayCommon()
 ![](https://github.com/jfUPB/sc2022-10-u2-e1-Michikatsu0/blob/master/problem1/Captura%20de%20pantalla%202022-03-05%20214635.png?raw=true)
-* Inicialmente se necesita
-Para poder comparar las estructuras necesitaba recorrer los arreglos dentro de ellas, para hacerlo utilice el **arrIn1->size" y el "arrIn2->size** para acceder a los respectivos tamaños de los arreglos de ambas estructuras de datos y compararlas mediante **if (arrIn1->pdata[i] == arrIn2->pdata[j])**.
-Luego antes de asignar el valor que se repitio en el arreglo
+* Inicialmente se necesitaban dos variables de datos que me servirám para asignar los valores del tamaño _**size**_ y el arreglo _**pdata**_ de la estructura array las cuales son _**size_vdataOut**_ y _**vdataOut[MAX]***_ respectivamente, pero tambien se necesitó de dos variables mas. Una variable temporal _**valueOut**_ que almacene el dato repetido de _**arrIn1->pdata[i]**_ y este lo asigne al arreglo _**vdataOut[MAX]***_ que luego se pasará al arreglo de salida _****_
+
+
+Para poder comparar las estructuras necesitaba recorrer los arreglos dentro de ellas, para hacerlo utilice el **arrIn1->size" y el "arrIn2->size** en un _**for**_ para acceder a los respectivos tamaños de los arreglos de ambas estructuras de datos y compararlas mediante **if (arrIn1->pdata[i] == arrIn2->pdata[j])**. Luego antes de asignar el valor que se repitio en el arreglo
